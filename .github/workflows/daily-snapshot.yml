@@ -1,0 +1,88 @@
+# Daily Tailout snapshot, 5 AM America/Chicago: Conditions + Quality per water, plus weather, SNOTEL, pin flags/sites
+# and 4-day flow history, published here (GitHub Pages: https://charliebryan-dot.github.io/tailout-data/).
+# Runs entirely on GitHub: no dependency on any personal machine or bot. Secrets (never printed):
+#   USGS_API_KEY           free key (api.waterdata.usgs.gov/signup); only this Action uses it, the app never ships it.
+#   TAILOUT_IOS_READ_TOKEN fine-grained read-only token for charliebryan-dot/tailout-ios (only if that repo is private).
+name: daily-snapshot
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 5:00 AM CDT
+    - cron: "0 11 * * *"   # 5:00 AM CST; the guard skips whichever one isn't 5 AM in Chicago
+  workflow_dispatch:
+    inputs:
+      deadline: { description: "Minutes to keep waiting on rate limits", default: "180" }
+concurrency: { group: tailout-data-publish, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  snapshot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - name: Only at 5 AM America/Chicago
+        id: when
+        run: |
+          h=$(TZ=America/Chicago date +%H)
+          if [ "$h" = "05" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=1" >> "$GITHUB_OUTPUT"; else echo "Not 5 AM in Chicago ($h); skipping."; fi
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == '1'
+        with: { path: pub, fetch-depth: 2 }
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == '1'
+        with:
+          repository: charliebryan-dot/tailout-ios
+          ref: t653-ios
+          path: app
+          token: ${{ secrets.TAILOUT_IOS_READ_TOKEN || github.token }}
+      - name: Reassemble large bundled data file
+        if: steps.when.outputs.run == '1'
+        working-directory: app
+        run: |
+          if ls Tailout/Resources/TroutWatersParts/state-trout-more.geojson.part* >/dev/null 2>&1; then
+            cat Tailout/Resources/TroutWatersParts/state-trout-more.geojson.part* > Tailout/Resources/TroutWaters/state-trout-more.geojson
+            sha256sum -c Tailout/Resources/TroutWatersParts/state-trout-more.geojson.sha256
+          fi
+      - name: Swift toolchain
+        if: steps.when.outputs.run == '1'
+        run: |
+          if ! command -v swift >/dev/null; then
+            curl -sSfL https://download.swift.org/swift-6.0.3-release/ubuntu2404/swift-6.0.3-RELEASE/swift-6.0.3-RELEASE-ubuntu24.04.tar.gz | tar xz -C "$RUNNER_TEMP"
+            echo "$RUNNER_TEMP/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin" >> "$GITHUB_PATH"
+          fi
+      - uses: actions/cache@v4
+        if: steps.when.outputs.run == '1'
+        with: { path: app/.snapshot-cache, key: "usgs-${{ github.run_id }}", restore-keys: "usgs-" }
+      - name: Generate (national)
+        if: steps.when.outputs.run == '1'
+        working-directory: app
+        env:
+          USGS_API_KEY: ${{ secrets.USGS_API_KEY }}
+          DEADLINE: ${{ github.event.inputs.deadline || '180' }}
+        run: |
+          [ -n "$USGS_API_KEY" ] || echo "::warning::USGS_API_KEY is not set: keyless USGS allows 50 requests/hour."
+          bash tools/snapshot/snapshot.sh out --batch 600 --deadline "$DEADLINE" --extras
+      - name: Check
+        if: steps.when.outputs.run == '1'
+        working-directory: app
+        run: |
+          python3 - <<'PY'
+          import json, os
+          m = json.load(open("out/tailout-daily-v1.meta.json")); print("daily", m)
+          assert m["schema"] == "tailout-daily" and m["v"] == 1 and m["pins"] > 20000, m
+          assert m["computed"] >= 1000, "too few waters computed to publish"
+          man = "out/tailout-manifest-v1.json"
+          if os.path.exists(man):
+              for k, f in json.load(open(man)).get("files", {}).items():
+                  p = "out/" + f["name"]; assert os.path.exists(p) and os.path.getsize(p) == f["bytes"], (k, p)
+          PY
+      - name: Publish (one data commit on top of history, so the repo never grows)
+        if: steps.when.outputs.run == '1'
+        working-directory: pub
+        run: |
+          cp -f ../app/out/tailout-daily-v1.json.deflate ../app/out/tailout-daily-v1.meta.json .
+          for f in tailout-weather-v1.json.deflate tailout-snotel-v1.json.deflate tailout-pins-v1.json.deflate tailout-history-v1.json.deflate tailout-manifest-v1.json; do
+            [ -f "../app/out/$f" ] && cp -f "../app/out/$f" .
+          done
+          git config user.name "tailout-data"; git config user.email "tailout-data@users.noreply.github.com"
+          git add -A tailout-*.json tailout-*.deflate
+          if git log -1 --format=%s | grep -Eq '^(snapshot|data) '; then git commit -q --amend -m "data $(date -u +%FT%TZ)"; else git commit -q -m "data $(date -u +%FT%TZ)"; fi
+          git push -q -f origin HEAD:main
