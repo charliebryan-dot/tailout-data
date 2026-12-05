@@ -1,0 +1,38 @@
+{
+ "schema": "tailout-manifest",
+ "v": 1,
+ "generated": "2026-12-12T04:13:41Z",
+ "scheduled": "2026-12-11T11:00:00Z",
+ "files": {
+  "daily": {
+   "name": "tailout-daily-v1.json.deflate",
+   "bytes": 196265,
+   "records": 20671,
+   "sha256": "c505fbea6f769be076e53252e7f6d7520d80844ac5cb9a4b5a50afe998852749"
+  },
+  "weather": {
+   "name": "tailout-weather-v1.json.deflate",
+   "bytes": 128959,
+   "records": 3138,
+   "sha256": "0fe8f2c868b7efa4efbfab707a7097fab1c39bfcfeda75efbfb8de32ccf08714"
+  },
+  "snotel": {
+   "name": "tailout-snotel-v1.json.deflate",
+   "bytes": 20345,
+   "records": 919,
+   "sha256": "6cde5d3978260966c76c2f4e63c33f6730524f098741a544c66ab3522f35486d"
+  },
+  "pins": {
+   "name": "tailout-pins-v1.json.deflate",
+   "bytes": 90741,
+   "records": 10913,
+   "sha256": "bcfb58d3b21eb5e870e60b97507977eaa65f287531f9734352a964bf7b61fb36"
+  },
+  "history": {
+   "name": "tailout-history-v1.json.deflate",
+   "bytes": 206472,
+   "records": 1880,
+   "sha256": "62d7601d9125f683ab24fe1929d6bf5e58ea9913df2ec7588a07ef11e2a3afaf"
+  }
+ }
+}
