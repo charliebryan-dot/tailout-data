@@ -12,3 +12,14 @@ Served by GitHub Pages at https://charliebryan-dot.github.io/tailout-data/tailou
 Streamflow and water-temperature readings come from the U.S. Geological Survey (USGS) Water Data for the Nation,
 https://waterdata.usgs.gov/ (USGS Water Data API). USGS data are public domain; provisional data are subject to revision.
 This project is not affiliated with or endorsed by USGS.
+
+## Pre-made contour tiles (contours-v1 release)
+
+`.github/workflows/contour-tiles.yml` pre-renders the USGS The National Map contour layer (carto.nationalmap.gov
+`contours/MapServer`, `layers=show:0,9,14,19`, the same image the app requests live: 512 px, dpi 192) at zoom 11-13
+around every Tailout trout pin (the pin's tile plus a one-tile ring at each zoom; targets in `contours/targets.json`
+plus any new `lat,lon` ids in the published pins/daily feeds). Tiles are lossless WebP in PMTiles v3 archives (one per
+zoom-6 shard, uncompressed directories) published as assets of the `contours-v1` release with `manifest.json`.
+Zoom 14+ stays live from USGS. The app falls back to the live USGS export for any missing tile or shard.
+
+Contours: USGS National Geospatial Program, The National Map (3DEP). U.S. public domain.

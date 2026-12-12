@@ -1,0 +1,34 @@
+# Pre-made USGS contour tiles for the Tailout app (weekly; resumes until every shard is built, then only refreshes
+# shards whose targets changed or when USGS refreshes the contour service). Output: PMTiles archives + manifest.json on the
+# GitHub release "contours-v1" of this repo. Runs entirely on GitHub: no personal machine, bot or key. Public USGS data only.
+# The app reads tiles with HTTP range requests and falls back to the live USGS export for anything missing.
+name: contour-tiles
+on:
+  schedule:
+    - cron: "23 7 * * 0"   # Sundays 07:23 UTC
+  workflow_dispatch:
+    inputs:
+      deadline: { description: "Minutes to render before stopping (the next run resumes)", default: "320" }
+      workers: { description: "Parallel USGS export requests (keep it polite: 4)", default: "4" }
+      only: { description: "Optional shard keys to rebuild, space separated (e.g. 6/11/22)", default: "" }
+concurrency: { group: tailout-contour-tiles, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  tiles:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Pillow
+        run: python3 -c "import PIL" 2>/dev/null || pip install --user --break-system-packages pillow
+      - name: Render and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEADLINE: ${{ github.event.inputs.deadline || '320' }}
+          WORKERS: ${{ github.event.inputs.workers || '4' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+        run: |
+          args=(--deadline-min "$DEADLINE" --workers "$WORKERS")
+          if [ -n "$ONLY" ]; then args+=(--only $ONLY); fi
+          python3 -u scripts/contour_tiles.py "${args[@]}"
