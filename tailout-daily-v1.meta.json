@@ -1,0 +1,13 @@
+{
+ "name": "tailout-daily-v1.json.deflate",
+ "schema": "tailout-daily",
+ "v": 1,
+ "generated": "2026-12-19T15:54:00Z",
+ "scheduled": "2026-12-19T11:00:00Z",
+ "records": 26706,
+ "bytes": 231441,
+ "json_bytes": 1341128,
+ "sha256": "bb9305bcdd4d83b85d7588e2f04c16f8c1f0185d7af2549f2bc1da64906ad439",
+ "pins": 26706,
+ "computed": 26706
+}

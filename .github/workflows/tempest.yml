@@ -1,0 +1,24 @@
+# TempEst-NEXT experimental 7-day water-temperature forecast, subset to the HUC-12s Tailout waters sit in.
+# Daily; keyless public source (HydroShare, CC BY 4.0); uses only this repo's GITHUB_TOKEN. Served by GitHub Pages:
+# https://charliebryan-dot.github.io/tailout-data/tempest-latest.json (the app fetches it directly; Pro only).
+name: tempest
+on:
+  schedule: [{ cron: "30 13 * * *" }]
+  workflow_dispatch: {}
+concurrency: { group: tailout-data-publish, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  tempest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - run: python3 scripts/tempest_subset.py tempest-latest.json
+      - name: Publish (one data commit on top of history, so the repo never grows)
+        run: |
+          git config user.name "tailout-data"; git config user.email "tailout-data@users.noreply.github.com"
+          git add tempest-latest.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          if git log -1 --format=%s | grep -Eq '^(snapshot|data) '; then git commit -q --amend -m "data $(date -u +%FT%TZ)"; else git commit -q -m "data $(date -u +%FT%TZ)"; fi
+          git push -q -f origin HEAD:main
