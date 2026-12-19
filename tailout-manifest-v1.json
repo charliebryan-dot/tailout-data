@@ -1,0 +1,32 @@
+{
+ "schema": "tailout-manifest",
+ "v": 1,
+ "generated": "2026-12-25T18:46:10Z",
+ "scheduled": "2026-12-25T11:00:00Z",
+ "files": {
+  "daily": {
+   "name": "tailout-daily-v1.json.deflate",
+   "bytes": 230558,
+   "records": 26706,
+   "sha256": "56e56474bdd9a8c58e698e5e52bf696d218d60fcf040452f055a82f1d527679d"
+  },
+  "snotel": {
+   "name": "tailout-snotel-v1.json.deflate",
+   "bytes": 21536,
+   "records": 919,
+   "sha256": "67e61783ad73a76450b8a8214da527265f9395b9418c8dfa4ca89eb78b5b23be"
+  },
+  "pins": {
+   "name": "tailout-pins-v1.json.deflate",
+   "bytes": 92347,
+   "records": 11081,
+   "sha256": "02cc622b551e378eb81f29f1223d7e882bc1c8290ced5e92a8599c970cfb19a2"
+  },
+  "history": {
+   "name": "tailout-history-v1.json.deflate",
+   "bytes": 198569,
+   "records": 1927,
+   "sha256": "d90e61f1398a0e70c66b8d82db2df15767b2711da7775de720d22c1af4ef3e5e"
+  }
+ }
+}
