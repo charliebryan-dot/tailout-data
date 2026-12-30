@@ -1,0 +1,45 @@
+# Pre-made USGS contour tiles for the Tailout app. ONE-TIME generation, manual runs only (no schedule: contours do not
+# change). Each run renders until its deadline and the next manual run resumes; once every shard is built a run is a
+# ~1 minute no-op. Re-run only if new pin areas are added and Charlie asks. Public repo: standard runners cost nothing. Output: PMTiles archives + manifest.json on the
+# GitHub release "contours-v1" of this repo. Runs entirely on GitHub: no personal machine, bot or key. Public USGS data only.
+# The app reads tiles with HTTP range requests and falls back to the live USGS export for anything missing.
+name: contour-tiles
+on:
+  workflow_dispatch:
+    inputs:
+      deadline: { description: "Minutes to render before stopping (the next run resumes)", default: "320" }
+      workers: { description: "Parallel USGS export requests (keep it polite: 6)", default: "6" }
+      chain: { description: "Follow-up runs to start by itself while shards remain (0 = none)", default: "3" }
+      only: { description: "Optional shard keys to rebuild, space separated (e.g. 6/11/22)", default: "" }
+concurrency: { group: tailout-contour-tiles, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  tiles:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Pillow
+        run: python3 -c "import PIL" 2>/dev/null || pip install --user --break-system-packages pillow
+      - name: Render and publish
+        id: render
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEADLINE: ${{ github.event.inputs.deadline || '320' }}
+          WORKERS: ${{ github.event.inputs.workers || '6' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+        run: |
+          args=(--deadline-min "$DEADLINE" --workers "$WORKERS")
+          if [ -n "$ONLY" ]; then args+=(--only $ONLY); fi
+          python3 -u scripts/contour_tiles.py "${args[@]}"
+      - name: Continue if shards remain (manual dispatch chain, no schedule)
+        if: steps.render.outputs.remaining != '0' && steps.render.outputs.remaining != '' && github.event.inputs.chain != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN: ${{ github.event.inputs.chain || '3' }}
+          DEADLINE: ${{ github.event.inputs.deadline || '320' }}
+          WORKERS: ${{ github.event.inputs.workers || '6' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+        run: |
+          gh workflow run contour-tiles.yml --ref "${GITHUB_REF_NAME}" -f chain="$((CHAIN-1))" -f deadline="$DEADLINE" -f workers="$WORKERS" -f only="$ONLY"

@@ -1,0 +1,32 @@
+{
+ "schema": "tailout-manifest",
+ "v": 1,
+ "generated": "2026-12-31T18:39:49Z",
+ "scheduled": "2026-12-31T11:00:00Z",
+ "files": {
+  "daily": {
+   "name": "driftpin-daily-v1.json.deflate",
+   "bytes": 231669,
+   "records": 26706,
+   "sha256": "bd0b8f8f7b32366539c3543ddb8d440462a9d0b9fdb50c0538d0bce94d62cc3d"
+  },
+  "snotel": {
+   "name": "driftpin-snotel-v1.json.deflate",
+   "bytes": 21614,
+   "records": 919,
+   "sha256": "7683cd56fbd585227b03d0d555bea78dedc7f44ab6a507c6851f817c8d5ba7a7"
+  },
+  "pins": {
+   "name": "driftpin-pins-v1.json.deflate",
+   "bytes": 92122,
+   "records": 11064,
+   "sha256": "3d23aaebdcbc4b3fd8b578937033993f63f415a2f0e7a41c3c73b629e09203b5"
+  },
+  "history": {
+   "name": "driftpin-history-v1.json.deflate",
+   "bytes": 196523,
+   "records": 1948,
+   "sha256": "b0652f4aa4a94422381b1df7de3697c506171ae5f2e84a83aee01e6c14c84744"
+  }
+ }
+}
