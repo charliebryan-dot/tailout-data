@@ -1,17 +1,17 @@
 {
  "schema": "driftpin-access-manifest",
  "v": 1,
- "generated": "2027-01-01T03:15:33Z",
+ "generated": "2027-01-01T19:10:16Z",
  "points": {
   "name": "driftpin-access-points-v1.json.deflate",
-  "bytes": 1448096,
-  "records": 59009,
-  "sha256": "c0c7df4d8166676a0ac26ae9901d2d3629f18a7e0a3adc1c31c4b94de60eb1f7"
+  "bytes": 1452248,
+  "records": 59144,
+  "sha256": "61af94ea17c0919ffedfacd2ca9a55448fb316d5adb719055e42a61671a6b300"
  },
  "easements": {
   "AK": {
    "name": "driftpin-access-easements-AK-v1.json.deflate",
-   "bytes": 7290,
+   "bytes": 7223,
    "records": 46,
    "bbox": [
     -170.2742,
@@ -19,12 +19,12 @@
     -134.4255,
     70.125
    ],
-   "sha256": "2d4a61caedb35abd3023888b5ac2fbfa13b88c0475735ee461912c85b0698bfd",
+   "sha256": "999314ae4b2a90697c341730c46384df6335908609034b2be873bf5c923d2ebf",
    "simplify_deg": 8e-05
   },
   "AL": {
    "name": "driftpin-access-easements-AL-v1.json.deflate",
-   "bytes": 38469,
+   "bytes": 38139,
    "records": 172,
    "bbox": [
     -88.2226,
@@ -32,12 +32,12 @@
     -85.0087,
     34.7642
    ],
-   "sha256": "2a1eb9385c8d10e142a925a9eb694f719007f30640b99c05ae01a186fe647102",
+   "sha256": "991d68f634d41ce90732b8bc81fda1b71e4cb8ffd1f7362067a04e3fa80403d5",
    "simplify_deg": 8e-05
   },
   "AR": {
    "name": "driftpin-access-easements-AR-v1.json.deflate",
-   "bytes": 533930,
+   "bytes": 528026,
    "records": 4633,
    "bbox": [
     -94.9363,
@@ -45,12 +45,12 @@
     -89.7933,
     36.5254
    ],
-   "sha256": "92e854d73f252583a11f49339f4d1757489fe2669b5406a3deab5b1066dba462",
+   "sha256": "f46473b06fa790a8c098e12e0ee9bdc05a7c763c1947e96b25a9cb9a02755e17",
    "simplify_deg": 8e-05
   },
   "AZ": {
    "name": "driftpin-access-easements-AZ-v1.json.deflate",
-   "bytes": 4753,
+   "bytes": 4732,
    "records": 15,
    "bbox": [
     -114.7348,
@@ -58,12 +58,12 @@
     -109.4297,
     35.881
    ],
-   "sha256": "13781fe2856edc651070e2e624f7db89618c785ef109cd5a5f341185dff3bd4b",
+   "sha256": "3881c281708e8a460bd36c16c3d063b2be643deb9b9a2009a38454de71c91c90",
    "simplify_deg": 8e-05
   },
   "CA": {
    "name": "driftpin-access-easements-CA-v1.json.deflate",
-   "bytes": 74481,
+   "bytes": 74374,
    "records": 421,
    "bbox": [
     -124.3159,
@@ -71,12 +71,12 @@
     -114.5256,
     42.008
    ],
-   "sha256": "334a0bc5bb1b5ea1d63d2a8f152b00eb998f5c053d92d2fdf6e1a23b7788e58e",
+   "sha256": "ba4ee946a7407b0c0b959c20ce00267d8b0bbc939c9ccc5ae00602ceaf6877e7",
    "simplify_deg": 8e-05
   },
   "CO": {
    "name": "driftpin-access-easements-CO-v1.json.deflate",
-   "bytes": 247475,
+   "bytes": 245324,
    "records": 1730,
    "bbox": [
     -109.0491,
@@ -84,12 +84,12 @@
     -102.0418,
     41.2196
    ],
-   "sha256": "d931ec5e29458cffd9d2861caacc210e91e3fcbe1d42c21a48e5293e16677cff",
+   "sha256": "139f274fec2bbbb865182659225deda96c0c8239233539447d47d559be11dd1a",
    "simplify_deg": 8e-05
   },
   "CT": {
    "name": "driftpin-access-easements-CT-v1.json.deflate",
-   "bytes": 2205,
+   "bytes": 2128,
    "records": 8,
    "bbox": [
     -73.6424,
@@ -97,12 +97,12 @@
     -72.1243,
     42.1672
    ],
-   "sha256": "654b3d2c248361db6c06540ef86d3a2d7a9d4268f459caa3aa3153e4a759919f",
+   "sha256": "70f74f91fd3b0ff29f252675b791920d2a687e580a1418977b6d28a1fadcf44f",
    "simplify_deg": 8e-05
   },
   "DC": {
    "name": "driftpin-access-easements-DC-v1.json.deflate",
-   "bytes": 518,
+   "bytes": 519,
    "records": 1,
    "bbox": [
     -76.8203,
@@ -110,25 +110,25 @@
     -76.8112,
     39.0121
    ],
-   "sha256": "377cba0ead6b94c77b0bdf629d9d1992266d712f55146ce18be9540525bba302",
+   "sha256": "98a59d67564043a7fea40d45fb86e04b2a99e316362c548f0b70a226df5d9eb0",
    "simplify_deg": 8e-05
   },
   "DE": {
    "name": "driftpin-access-easements-DE-v1.json.deflate",
-   "bytes": 1306,
+   "bytes": 1292,
    "records": 3,
    "bbox": [
-    -76.261,
-    38.1237,
+    -76.2608,
+    38.1238,
     -75.2817,
     39.2087
    ],
-   "sha256": "0384001fd9b5107dbdaf65770336d1987ef96d01cf8418c54a8c05d13cc8885f",
+   "sha256": "eddab751dd72ece3949faaad557f4830b73e0f13651255d3290f8c2ee8a2b2bb",
    "simplify_deg": 8e-05
   },
   "FL": {
    "name": "driftpin-access-easements-FL-v1.json.deflate",
-   "bytes": 8932,
+   "bytes": 8890,
    "records": 68,
    "bbox": [
     -85.1396,
@@ -136,12 +136,12 @@
     -80.093,
     30.0002
    ],
-   "sha256": "6cd0332c96d768d6e8c7b91b99b5daa7f1dad1d39e11cca2ecf0ae8c598baff7",
+   "sha256": "ef8014c50c1e6cec06ad74ed1847d150eb569b08937eb259b198ead8b69479e5",
    "simplify_deg": 8e-05
   },
   "GA": {
    "name": "driftpin-access-easements-GA-v1.json.deflate",
-   "bytes": 88318,
+   "bytes": 87139,
    "records": 266,
    "bbox": [
     -84.9131,
@@ -149,12 +149,12 @@
     -81.2072,
     34.765
    ],
-   "sha256": "5ee879ab66bccd5390eec862f4016db59cd7b59b8bd4fabfcdc6672be5bd7e3d",
+   "sha256": "c73052a186e52bea1ce6c4b109a6232a7613d54bf2f4c0d4c60a7e534a3a5e53",
    "simplify_deg": 8e-05
   },
   "HI": {
    "name": "driftpin-access-easements-HI-v1.json.deflate",
-   "bytes": 3540,
+   "bytes": 3500,
    "records": 10,
    "bbox": [
     -159.4848,
@@ -162,12 +162,12 @@
     -155.8694,
     22.2325
    ],
-   "sha256": "ab780d9e68b990eb7605422dc8ed593813ba0777d37e3954a55468cc1afb9d6e",
+   "sha256": "33a0a12c9049968e07d01de12080179128e43818eb7103c91e1173774b8afe1d",
    "simplify_deg": 8e-05
   },
   "IA": {
    "name": "driftpin-access-easements-IA-v1.json.deflate",
-   "bytes": 19026,
+   "bytes": 18885,
    "records": 129,
    "bbox": [
     -96.3605,
@@ -175,12 +175,12 @@
     -90.7728,
     43.593
    ],
-   "sha256": "b7d64f5f0e90f80a6214ba6d51aa42f116b639f59ea836ddda85e755bddc5fa9",
+   "sha256": "d45c947c01f2cfbd5dd94e01b8e1e612ef10bc6ec718c15c074921e2e8361d6c",
    "simplify_deg": 8e-05
   },
   "ID": {
    "name": "driftpin-access-easements-ID-v1.json.deflate",
-   "bytes": 34090,
+   "bytes": 34000,
    "records": 166,
    "bbox": [
     -117.431,
@@ -188,12 +188,12 @@
     -111.0472,
     48.9562
    ],
-   "sha256": "df1896a1cb6ea7041cee9ec2283ff49c3b4fa39e0dd01acce39bd5cbe9a81fe2",
+   "sha256": "098b6333f2a8266743afb1e1c78ddcac5fa4b364bc50c0b35b2a3acb54a070ec",
    "simplify_deg": 8e-05
   },
   "IL": {
    "name": "driftpin-access-easements-IL-v1.json.deflate",
-   "bytes": 20104,
+   "bytes": 19978,
    "records": 105,
    "bbox": [
     -91.516,
@@ -201,12 +201,12 @@
     -88.0641,
     42.2873
    ],
-   "sha256": "7ae354ee124d2a4a4e9ea34f1d09968ab7e57c28726b12d99153f217e189cf1e",
+   "sha256": "c5386c3dd1cf94d469af69f645e72b8cc6a7ecd1203a9e6493d84081b08152bd",
    "simplify_deg": 8e-05
   },
   "IN": {
    "name": "driftpin-access-easements-IN-v1.json.deflate",
-   "bytes": 8988,
+   "bytes": 8962,
    "records": 64,
    "bbox": [
     -87.7807,
@@ -214,12 +214,12 @@
     -84.9553,
     41.6526
    ],
-   "sha256": "a1a4f07762fe2c0b087f69774e739d30aa4b3035019d81ae6b4e2fcdda8d7f79",
+   "sha256": "516d01e357de0c8947f54dfb406f1afbdf637e12a6ba8172cfce9bd73445e13a",
    "simplify_deg": 8e-05
   },
   "KS": {
    "name": "driftpin-access-easements-KS-v1.json.deflate",
-   "bytes": 273535,
+   "bytes": 271076,
    "records": 691,
    "bbox": [
     -102.0421,
@@ -227,12 +227,12 @@
     -94.6129,
     39.9717
    ],
-   "sha256": "b1c98091f9984a76b8a73079b7b7cac995263b53ec171047e2dc3164af4a829a",
+   "sha256": "aa329830523cf61de6de239e9ea6d6f1d118810241867fa195b60d46d13a24fe",
    "simplify_deg": 8e-05
   },
   "KY": {
    "name": "driftpin-access-easements-KY-v1.json.deflate",
-   "bytes": 24164,
+   "bytes": 23996,
    "records": 145,
    "bbox": [
     -88.3353,
@@ -240,12 +240,12 @@
     -82.8686,
     39.2689
    ],
-   "sha256": "2ffc2d7aeb2ecf18569a8d8ff7bcba220eb4615cb317511f3a9f83562622d360",
+   "sha256": "e8db26754b487748016551b582d378760702d72768b89458057ef8b217b3c1f0",
    "simplify_deg": 8e-05
   },
   "LA": {
    "name": "driftpin-access-easements-LA-v1.json.deflate",
-   "bytes": 25077,
+   "bytes": 24812,
    "records": 161,
    "bbox": [
     -94.3784,
@@ -253,12 +253,12 @@
     -89.1671,
     32.7784
    ],
-   "sha256": "00f9bbb65d68f09c5773ca077f9323be88671ebbb41bb1f4deb60b72ceb91a6d",
+   "sha256": "19d67a5488dcb9c8d69da2d35a7bd2a6d06814e1a7cc7897e52dbb4fe141fe50",
    "simplify_deg": 8e-05
   },
   "MA": {
    "name": "driftpin-access-easements-MA-v1.json.deflate",
-   "bytes": 3633,
+   "bytes": 3617,
    "records": 17,
    "bbox": [
     -72.5413,
@@ -266,12 +266,12 @@
     -69.9572,
     43.1808
    ],
-   "sha256": "02dc2ebf3e753f6fbde64d3eb564b658087b7e308c6b92434b0067269097f393",
+   "sha256": "5298a2454da983c9c1fbba26854644e4ab3647c84fbdaf54b5b1b670d74d63b1",
    "simplify_deg": 8e-05
   },
   "MD": {
    "name": "driftpin-access-easements-MD-v1.json.deflate",
-   "bytes": 61348,
+   "bytes": 60870,
    "records": 18,
    "bbox": [
     -79.4696,
@@ -279,12 +279,12 @@
     -75.0298,
     39.4949
    ],
-   "sha256": "77434287ce31e505088b245c35548eb710932d760e387670ea6431accc825d5a",
+   "sha256": "373acdf4b459af1a1f3f8c0a61aaef08a760744fbfa6b2d839dba9d5120add0c",
    "simplify_deg": 8e-05
   },
   "ME": {
    "name": "driftpin-access-easements-ME-v1.json.deflate",
-   "bytes": 2305,
+   "bytes": 2333,
    "records": 11,
    "bbox": [
     -70.6134,
@@ -292,12 +292,12 @@
     -67.1492,
     46.889
    ],
-   "sha256": "8aad3265c371b066e99f69abca939b70297d6d45a9991f08e6ed3a6b2c2f984b",
+   "sha256": "85e337c4a277d9e04e73a0397e1061a62b4713c625c3cd45449790d0498aa420",
    "simplify_deg": 8e-05
   },
   "MI": {
    "name": "driftpin-access-easements-MI-v1.json.deflate",
-   "bytes": 2839,
+   "bytes": 2799,
    "records": 18,
    "bbox": [
     -87.951,
@@ -305,12 +305,12 @@
     -83.4623,
     46.9466
    ],
-   "sha256": "0e77ba0ef9ac709bd6d605e500b4f4642e4204ba346d6c89b72d47d1ba866852",
+   "sha256": "4fcce3848e0bb90219e477fa93a85b44ddf9bf3446c0a87b6c5a47da27eb4ee7",
    "simplify_deg": 8e-05
   },
   "MN": {
    "name": "driftpin-access-easements-MN-v1.json.deflate",
-   "bytes": 14915,
+   "bytes": 14873,
    "records": 110,
    "bbox": [
     -97.031,
@@ -318,25 +318,25 @@
     -91.3241,
     48.4276
    ],
-   "sha256": "6a399d3e1bf98cc60cc7634aee2842ad6432e5c149d3b35b0ecea948420aac0b",
+   "sha256": "be27a29936fa737ee0ee57ac92e2cff029cf2e81e5704cc65aa28ec9c332a3bb",
    "simplify_deg": 8e-05
   },
   "MO": {
    "name": "driftpin-access-easements-MO-v1.json.deflate",
-   "bytes": 298221,
-   "records": 1241,
+   "bytes": 297196,
+   "records": 1240,
    "bbox": [
     -95.7731,
     35.8201,
     -89.1213,
-    40.5929
+    40.593
    ],
-   "sha256": "064ccfba709ad01a3a130dae3afc734a622b6a86c6cbb06386d7a64cd7d8e4b9",
+   "sha256": "e32712f59cab9a9287020ccf5d9c166536331d4ff10e48e0d06731481dcf02b1",
    "simplify_deg": 8e-05
   },
   "MS": {
    "name": "driftpin-access-easements-MS-v1.json.deflate",
-   "bytes": 20391,
+   "bytes": 20078,
    "records": 90,
    "bbox": [
     -90.9491,
@@ -344,12 +344,12 @@
     -88.3086,
     34.7049
    ],
-   "sha256": "e13f6bbf15f08c9f522bf8c6894405844c28210e59ff77e80983a5e2641bf8e6",
+   "sha256": "48d250a953b6241e38c30bf66f847ef849e3db58c615d7db2d2459297e836ee5",
    "simplify_deg": 8e-05
   },
   "MT": {
    "name": "driftpin-access-easements-MT-v1.json.deflate",
-   "bytes": 76982,
+   "bytes": 76460,
    "records": 501,
    "bbox": [
     -116.0116,
@@ -357,12 +357,12 @@
     -104.0433,
     48.9993
    ],
-   "sha256": "212f893a6a6d55a8820fde7734712a1eaea8d14abef01f069e6063ea3ab834fd",
+   "sha256": "119b47b21b7cd7f6362a865051326e0bb97617d641f608f09d8e4eeaf8258f5a",
    "simplify_deg": 8e-05
   },
   "NC": {
    "name": "driftpin-access-easements-NC-v1.json.deflate",
-   "bytes": 15923,
+   "bytes": 15778,
    "records": 67,
    "bbox": [
     -82.3953,
@@ -370,12 +370,12 @@
     -75.4752,
     36.4154
    ],
-   "sha256": "2f66cc9080ad7a2c9a124e6541a0f8c5a3ee2c1d452c9878a7817450eab7991a",
+   "sha256": "2ee4bdc8cc48ffb8275e0efa82479cff8e1afad0d92b666a424a4dc12b6dc80f",
    "simplify_deg": 8e-05
   },
   "ND": {
    "name": "driftpin-access-easements-ND-v1.json.deflate",
-   "bytes": 308155,
+   "bytes": 306584,
    "records": 4044,
    "bbox": [
     -104.0464,
@@ -383,12 +383,12 @@
     -96.8246,
     49.0003
    ],
-   "sha256": "46d83a7f373f30fe4b823c0605ad9b053a0edafa63f17f7de70193de1a0db09f",
+   "sha256": "49c5cffd612ade41143d3f20a759ecb123566a48eb7941ffe09d08d310fa01d8",
    "simplify_deg": 8e-05
   },
   "NE": {
    "name": "driftpin-access-easements-NE-v1.json.deflate",
-   "bytes": 10697,
+   "bytes": 10614,
    "records": 88,
    "bbox": [
     -103.5222,
@@ -396,25 +396,25 @@
     -96.5725,
     43.0709
    ],
-   "sha256": "2ef9af4b055805ffe878c06817e45fb2d0aaedc88672d574f7590a7fb4570b9c",
+   "sha256": "4460e4c0e696a5f15c2734fdf5ee44020da74b6735788e881486c3dce2e56491",
    "simplify_deg": 8e-05
   },
   "NH": {
    "name": "driftpin-access-easements-NH-v1.json.deflate",
-   "bytes": 748,
+   "bytes": 727,
    "records": 3,
    "bbox": [
     -71.1464,
     43.069,
-    -70.5475,
-    44.783
+    -70.5476,
+    44.7137
    ],
-   "sha256": "806031d455475521bc8fdcc286014cf45fbf7b49061dfcf67d620872906a43bf",
+   "sha256": "30eb5e9c20c90774f8052dd683336ef64f653df39517c6d34b60ba12cb1cfca7",
    "simplify_deg": 8e-05
   },
   "NJ": {
    "name": "driftpin-access-easements-NJ-v1.json.deflate",
-   "bytes": 2552,
+   "bytes": 2563,
    "records": 10,
    "bbox": [
     -75.7465,
@@ -422,12 +422,12 @@
     -74.2691,
     41.1565
    ],
-   "sha256": "be83a344b466f9ceb498f1945496adf663904cbcc6e2be677384992599bb14a8",
+   "sha256": "a2a27a02c4cf63f9357f966f3280a409998d836c1e453aa2e3f29acb962ce541",
    "simplify_deg": 8e-05
   },
   "NM": {
    "name": "driftpin-access-easements-NM-v1.json.deflate",
-   "bytes": 4538,
+   "bytes": 4472,
    "records": 12,
    "bbox": [
     -107.0898,
@@ -435,12 +435,12 @@
     -103.0436,
     36.5916
    ],
-   "sha256": "9ecd25da82fd50d13ec2f604e4858d8e2d207f3f11522a562d15b4c1c1b0bea6",
+   "sha256": "43588c418a405705b32be6bb0f437dce360468e06290292b1b607f7d629a744b",
    "simplify_deg": 8e-05
   },
   "NV": {
    "name": "driftpin-access-easements-NV-v1.json.deflate",
-   "bytes": 5353,
+   "bytes": 5344,
    "records": 25,
    "bbox": [
     -119.7901,
@@ -448,12 +448,12 @@
     -114.2002,
     41.6817
    ],
-   "sha256": "c3ccc827d0f381df5df6c94aa65f39569eb7d2a3a859ce83419f5a4debe253a5",
+   "sha256": "06320ab635309092d6942abd614727e526f7e95df9ce761214a31a92d917b944",
    "simplify_deg": 8e-05
   },
   "NY": {
    "name": "driftpin-access-easements-NY-v1.json.deflate",
-   "bytes": 2815,
+   "bytes": 2810,
    "records": 11,
    "bbox": [
     -78.4578,
@@ -461,12 +461,12 @@
     -73.2037,
     43.1529
    ],
-   "sha256": "32392e05b37187a708472109d6fee205c2290e772173f7baca6e39ff63dbf007",
+   "sha256": "e755eb3d60599c64795c635ae61f6119920815a1eca6366b55546206454a6426",
    "simplify_deg": 8e-05
   },
   "OH": {
    "name": "driftpin-access-easements-OH-v1.json.deflate",
-   "bytes": 113454,
+   "bytes": 111775,
    "records": 338,
    "bbox": [
     -84.8203,
@@ -474,12 +474,12 @@
     -80.3197,
     41.9776
    ],
-   "sha256": "9596d8be42f458e275a0888658fb1366e922d8ad0e46bf49517e639f7338d0b1",
+   "sha256": "20fafb1c9ba48b24cf70cb428649e8160905667041552787b4014ef074d3d9fd",
    "simplify_deg": 8e-05
   },
   "OK": {
    "name": "driftpin-access-easements-OK-v1.json.deflate",
-   "bytes": 184522,
+   "bytes": 183018,
    "records": 371,
    "bbox": [
     -102.8864,
@@ -487,12 +487,12 @@
     -94.4507,
     36.9993
    ],
-   "sha256": "7132c573c7de27b7e151578d11683ecbb2281cb8a7c50a9663f34a09d3c5aec0",
+   "sha256": "3892d19b7dcecd31d949596cb1c6f2ab97b276c9de95e72d15f75ce1eb2ee41d",
    "simplify_deg": 8e-05
   },
   "OR": {
    "name": "driftpin-access-easements-OR-v1.json.deflate",
-   "bytes": 14840,
+   "bytes": 14757,
    "records": 111,
    "bbox": [
     -124.4107,
@@ -500,12 +500,12 @@
     -117.6979,
     45.8752
    ],
-   "sha256": "f378c94d300158da7d8cc04e5092589cfa6dfcfbe7515031db4fffe8313de7ee",
+   "sha256": "6a55ac67a6b3ab6e53f90be4ee7881169135095848dfb3075dfb53e33856feca",
    "simplify_deg": 8e-05
   },
   "PA": {
    "name": "driftpin-access-easements-PA-v1.json.deflate",
-   "bytes": 23249,
+   "bytes": 23141,
    "records": 168,
    "bbox": [
     -80.5193,
@@ -513,12 +513,12 @@
     -76.0259,
     42.3521
    ],
-   "sha256": "bc1ea8a547f1fa6196d0fcc56f482e97cb57140e2fb01d62dc6127dd3393a53b",
+   "sha256": "9afd17b721ccc662f7bc41e7e1fabd3330319f7a2c198c77b697e0b9c3447f19",
    "simplify_deg": 8e-05
   },
   "RI": {
    "name": "driftpin-access-easements-RI-v1.json.deflate",
-   "bytes": 1217,
+   "bytes": 1247,
    "records": 5,
    "bbox": [
     -71.651,
@@ -526,25 +526,25 @@
     -71.2373,
     41.4903
    ],
-   "sha256": "60860f2cb9d8874a3d1faf9082873110beb98ab5f02015666364af1b34284952",
+   "sha256": "d2d687c9910dd8078783056239644edf5de59432e6826370c5100a2f644339a3",
    "simplify_deg": 8e-05
   },
   "SC": {
    "name": "driftpin-access-easements-SC-v1.json.deflate",
-   "bytes": 14225,
+   "bytes": 14090,
    "records": 37,
    "bbox": [
-    -82.6747,
+    -82.6748,
     31.8674,
     -79.4147,
     34.5672
    ],
-   "sha256": "4f77d266fa58a97873a9c09389992753faed3cb3bc54b5768756e502c8d008e7",
+   "sha256": "119dec4ec0fd70c469fb43815126dd900eea34ea94b27f9467c43f420b5911ae",
    "simplify_deg": 8e-05
   },
   "SD": {
    "name": "driftpin-access-easements-SD-v1.json.deflate",
-   "bytes": 222249,
+   "bytes": 219538,
    "records": 994,
    "bbox": [
     -104.0378,
@@ -552,12 +552,12 @@
     -96.4504,
     45.9396
    ],
-   "sha256": "b41acc8950b486d85b96e23cf6a338fa79b42c839460cbd4538652beb7c962f4",
+   "sha256": "66a130cd5fbce88331025a2220111537b10a294cc037b1f7a4889c79fcb220f8",
    "simplify_deg": 8e-05
   },
   "TN": {
    "name": "driftpin-access-easements-TN-v1.json.deflate",
-   "bytes": 34149,
+   "bytes": 33845,
    "records": 230,
    "bbox": [
     -89.4058,
@@ -565,12 +565,12 @@
     -84.9439,
     36.8719
    ],
-   "sha256": "2172ef994f3ca2ae2df2efeb5e4cf495847ad2cd9d5e15dfd83aefaeb339a9f2",
+   "sha256": "a9bb3e17111c926d841a9cd92922407dad26c903b640e767e93e4cc44c8d3419",
    "simplify_deg": 8e-05
   },
   "TX": {
    "name": "driftpin-access-easements-TX-v1.json.deflate",
-   "bytes": 73289,
+   "bytes": 72595,
    "records": 278,
    "bbox": [
     -100.9153,
@@ -578,12 +578,12 @@
     -94.266,
     33.5223
    ],
-   "sha256": "f8600e2334a836fe1be262eaa99da8ac884450e496d2a17c98f87e95dd43dc5d",
+   "sha256": "c541bb894d6272d5f60dde5264e6645a90262f8eae8006d27f6e50bd3bb8fc0b",
    "simplify_deg": 8e-05
   },
   "UT": {
    "name": "driftpin-access-easements-UT-v1.json.deflate",
-   "bytes": 1955,
+   "bytes": 1957,
    "records": 9,
    "bbox": [
     -113.4183,
@@ -591,12 +591,12 @@
     -109.0481,
     42.1794
    ],
-   "sha256": "b6d4a853a1c2e8427483be7494f72c58d7130675814c29e616a671292fe55b17",
+   "sha256": "5f34eb50e61c09a6097e3134a6842573730eca4b4dca7a28b6bbbe3703e7e23f",
    "simplify_deg": 8e-05
   },
   "VA": {
    "name": "driftpin-access-easements-VA-v1.json.deflate",
-   "bytes": 16564,
+   "bytes": 16428,
    "records": 68,
    "bbox": [
     -80.9119,
@@ -604,12 +604,12 @@
     -75.9195,
     37.8049
    ],
-   "sha256": "d4489ec4d536b6a18f4a28a3e9fdf759024f7325ff796820782b10a17b18e95e",
+   "sha256": "e8373875b085027110d929c585820766a718df14fd85ca2fe9b6b1a4d5047e67",
    "simplify_deg": 8e-05
   },
   "VT": {
    "name": "driftpin-access-easements-VT-v1.json.deflate",
-   "bytes": 1020,
+   "bytes": 1048,
    "records": 5,
    "bbox": [
     -73.1364,
@@ -617,12 +617,12 @@
     -72.0509,
     44.9407
    ],
-   "sha256": "3dffed3b8f717f7cd8edf94292bfe05ba7fe1bdf9d2169bbe8cdca151cfea67d",
+   "sha256": "7f9b3d2b1aeca49d938304964c619760344d12e23229b7f234a8f82079ccc240",
    "simplify_deg": 8e-05
   },
   "WA": {
    "name": "driftpin-access-easements-WA-v1.json.deflate",
-   "bytes": 30564,
+   "bytes": 30270,
    "records": 189,
    "bbox": [
     -124.7544,
@@ -630,25 +630,25 @@
     -117.4263,
     48.7841
    ],
-   "sha256": "b19563b84335723556c3d414f6a31143d38768140ad526449adf82893969912f",
+   "sha256": "999577548c2fcc81fdd28298e5fd3a2cee5e9a48910b1d365903a3d6621831d6",
    "simplify_deg": 8e-05
   },
   "WI": {
    "name": "driftpin-access-easements-WI-v1.json.deflate",
-   "bytes": 410173,
-   "records": 1890,
+   "bytes": 406172,
+   "records": 1888,
    "bbox": [
     -92.8687,
     41.6823,
     -86.8052,
     46.8824
    ],
-   "sha256": "0539caa697f78cfe92408f6fd10c689e59bc634ea55f9386d0ae08416b66c594",
+   "sha256": "54c6de16e05d23d8a5424b7b3032c0e316fa4dc80a024d385e7d461146648047",
    "simplify_deg": 8e-05
   },
   "WV": {
    "name": "driftpin-access-easements-WV-v1.json.deflate",
-   "bytes": 22996,
+   "bytes": 22795,
    "records": 133,
    "bbox": [
     -82.7509,
@@ -656,12 +656,12 @@
     -79.1033,
     40.718
    ],
-   "sha256": "841179af98babb9fd2ded1298cc0daa182c88e55516923d86cc03a88961bc124",
+   "sha256": "9e6da55513617f8a1d5ea88d25f49a0c84c50d08842485ce3550637faf3c4590",
    "simplify_deg": 8e-05
   },
   "WY": {
    "name": "driftpin-access-easements-WY-v1.json.deflate",
-   "bytes": 20474,
+   "bytes": 20428,
    "records": 231,
    "bbox": [
     -111.0441,
@@ -669,16 +669,16 @@
     -104.0527,
     44.9429
    ],
-   "sha256": "d9d34a3af89bd11c829c3e0a959a856bc8467bab2f034f8fe75f750c7933304a",
+   "sha256": "4c87e56ab960f60fac821d631893a4f45aa056c4e00203714504b4d9b4dba797",
    "simplify_deg": 8e-05
   }
  },
  "totals": {
-  "points_records": 59009,
-  "points_bytes": 1448096,
+  "points_records": 59144,
+  "points_bytes": 1452248,
   "easement_states": 51,
-  "easement_records": 20157,
-  "easement_bytes": 3432556,
-  "combined_bytes": 4880652
+  "easement_records": 20154,
+  "easement_bytes": 3403217,
+  "combined_bytes": 4855465
  }
 }
