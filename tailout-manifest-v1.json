@@ -1,32 +1,32 @@
 {
  "schema": "tailout-manifest",
  "v": 1,
- "generated": "2027-01-01T18:58:10Z",
- "scheduled": "2027-01-01T11:00:00Z",
+ "generated": "2027-01-02T17:28:51Z",
+ "scheduled": "2027-01-02T11:00:00Z",
  "files": {
   "daily": {
    "name": "tailout-daily-v1.json.deflate",
-   "bytes": 231364,
+   "bytes": 231018,
    "records": 26706,
-   "sha256": "c6df04468d0cf974e04bf338b5aa067e8775d81d8a16c54a3e63e4616ee32d78"
+   "sha256": "77bcece951e89af0c77906e70f8689ea1f8e856d0e67b9635ebdc3fc732cd7c1"
   },
   "snotel": {
    "name": "tailout-snotel-v1.json.deflate",
-   "bytes": 21661,
+   "bytes": 21668,
    "records": 919,
-   "sha256": "f7e4a1bcdb65f24dc5592e8e1c6bbcde24a1896336c6f08752d625972bb5b5ba"
+   "sha256": "218afbf1126fb00065a783cac238e5cb4da14bfb8ced0b66dc4f8a30e3ce4d91"
   },
   "pins": {
    "name": "tailout-pins-v1.json.deflate",
-   "bytes": 92207,
-   "records": 11072,
-   "sha256": "ff78b692a238e4d875a431f627ed45fa1633908fb773198b92f7e5ffb89a3821"
+   "bytes": 92117,
+   "records": 11064,
+   "sha256": "1e5e515cd08d4848de90a2bb3f0a1e1aa937d9cc867afbf98f555e946edc0de5"
   },
   "history": {
    "name": "tailout-history-v1.json.deflate",
-   "bytes": 195070,
+   "bytes": 192840,
    "records": 1948,
-   "sha256": "eb0fbdc725f0d173305f648ac13c9fb147ec0b6a3a006418c29b9542bf593926"
+   "sha256": "5ea2d0106d3e85141b7d46a8f56a2b63270521a196830b2f5ba54711797ecd02"
   }
  }
 }

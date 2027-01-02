@@ -2,12 +2,12 @@
  "name": "tailout-daily-v1.json.deflate",
  "schema": "tailout-daily",
  "v": 1,
- "generated": "2027-01-01T18:58:10Z",
- "scheduled": "2027-01-01T11:00:00Z",
+ "generated": "2027-01-02T17:28:51Z",
+ "scheduled": "2027-01-02T11:00:00Z",
  "records": 26706,
- "bytes": 231364,
- "json_bytes": 1347195,
- "sha256": "c6df04468d0cf974e04bf338b5aa067e8775d81d8a16c54a3e63e4616ee32d78",
+ "bytes": 231018,
+ "json_bytes": 1349848,
+ "sha256": "77bcece951e89af0c77906e70f8689ea1f8e856d0e67b9635ebdc3fc732cd7c1",
  "pins": 26706,
  "computed": 26706
 }
